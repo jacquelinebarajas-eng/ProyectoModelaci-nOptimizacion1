@@ -30,8 +30,8 @@ media_real = np.maximum(dem[1:], 0.5)
 historial = rng.poisson(media_real, size=(dias, n))  
 lam = historial.mean(axis=0)                          # MLE de Poisson: lambda = media
 
-print("Demanda de la instancia (primeros 5):", dem[1:6])
-print("Lambda ajustada        (primeros 5):", np.round(lam[:5], 2))
+print("Error absoluto medio entre lambda y media real:",
+      round(np.mean(np.abs(lam - dem[1:])), 3))
 
 # PASO 2
 esc = np.zeros((S, n))

@@ -30,8 +30,12 @@ d_rob = esc["d_rob"]
 n = len(D) - 1
 
 # Conjuntos
-nodos = [i for i in range(0, n+1)]
+# V = 0,1,2...20, donde 0 es la bodega y 1,2,..,20 son los puntos de entrega
+nodos = [i for i in range(0, n+1)]  
+# Puntos de entrega = 1,2,..20 
 clientes = [i for i in range(1, n+1)]
+# Cada arco $(i, j)$ representa el viaje directo del nodo i al nodo j
+# Son ordenados porque (3, 5) y (5, 3) son arcos distintos, uno de ida y otro de regreso.
 arcos = [(i, j) for i in nodos for j in nodos if i != j]
 
 # Parámetros fijos
