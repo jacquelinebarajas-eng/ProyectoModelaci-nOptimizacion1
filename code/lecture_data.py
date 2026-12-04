@@ -50,11 +50,11 @@ print("Instancia:", dim-1, "clientes, demanda total =", dem_total.sum())
 
 # Submuestra: barrio alejado del depósito.
 # Centro del barrio = cliente en el percentil 75 de distancia al depósito;
-# se toman los n clientes más cercanos a ese centro.
+# Se toman los n clientes más cercanos a ese centro.
 dist_deposito = D_total[0, 1:]
 centro = np.argsort(dist_deposito)[int(0.75*len(dist_deposito))] + 1
 orden = [j for j in np.argsort(D_total[centro]) if j != 0]
-idx = [0] + orden[:n]          # nodo 0 = depósito, luego los n clientes
+idx = [0] + orden[:n]          # depósito + puntos de la zona
 
 D = D_total[np.ix_(idx, idx)]  # distancias de la submuestra
 coords = coords_total[idx]
