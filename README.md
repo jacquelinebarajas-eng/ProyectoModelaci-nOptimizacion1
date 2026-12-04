@@ -1,10 +1,8 @@
 # Planeación robusta de rutas con demanda estocástica
 
-Proyecto final de la materia **Modelación y Optimización 1** (Maestría en Modelación y Optimización de Procesos, CIMAT).
+Proyecto final de la materia **Modelación y Optimización 1**
 
 Se aplica el enfoque de planeación robusta de Bernardo y Pannek (2018) al **problema de enrutamiento de vehículos con capacidad y demanda estocástica**, en una zona de 20 puntos de la instancia de reparto de Loggi en Belém, Brasil (`Loggi-n401-k23`). La demanda de cada punto se modela con una distribución Poisson, se calcula una demanda robusta controlada por un parámetro de protección ω, se resuelve un CVRP con CPLEX para cada ω y los planes se evalúan con simulación Monte Carlo.
-
-**Autora.** Jacqueline Barajas Gamas
 
 ## Estructura del repositorio
 
