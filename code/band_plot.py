@@ -5,13 +5,13 @@
 # haber estimado el promedio con 100 días de historial.
 # ------------------------------
 
-import os
-import numpy as np
-import matplotlib.pyplot as plt
+import os                          # rutas de archivos (os.path.join)
+import numpy as np                 # cargar los datos .npz y calcular el error estándar
+import matplotlib.pyplot as plt    # gráficas
 
 carpeta_datos = r"C:\Users\LENOVO\ProyectoModelaci-nOptimizacion1\data"
 carpeta_resultados = r"C:\Users\LENOVO\ProyectoModelaci-nOptimizacion1\result"
-dias = 100
+dias = 100 # días de historial 
 
 datos = np.load(os.path.join(carpeta_datos, "datos.npz"))
 esc = np.load(os.path.join(carpeta_resultados, "escenarios.npz"))

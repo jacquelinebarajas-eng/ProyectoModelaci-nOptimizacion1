@@ -5,9 +5,9 @@
 # número de paquetes.
 # ------------------------------
 
-import os
-import numpy as np
-import matplotlib.pyplot as plt
+import os                          # rutas de archivos (os.path.join)
+import numpy as np                 # cargar los escenarios guardados en .npz
+import matplotlib.pyplot as plt    # gráficas
 
 carpeta_resultados = r"C:\Users\LENOVO\ProyectoModelaci-nOptimizacion1\result"
 

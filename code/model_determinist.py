@@ -4,12 +4,12 @@
 # demanda de la instancia (mu_i), sin escenarios ni demanda robusta. 
 #  ------------------------------
 
-import os
-import json
-import math
-import time
-import numpy as np
-from docplex.mp.model import Model
+import os                            # rutas de archivos y carpetas (os.path.join, os.makedirs)
+import json                          # guardar las rutas en un archivo .json
+import math                          # math.ceil para el número mínimo de vehículos
+import time                          # medir el tiempo de ejecución
+import numpy as np                   # cargar los datos guardados en .npz
+from docplex.mp.model import Model   # construir y resolver el modelo con CPLEX
 
 carpeta_datos = r"C:\Users\LENOVO\ProyectoModelaci-nOptimizacion1\data"
 carpeta_resultados = r"C:\Users\LENOVO\ProyectoModelaci-nOptimizacion1\result"

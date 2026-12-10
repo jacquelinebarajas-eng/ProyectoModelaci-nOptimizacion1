@@ -3,8 +3,8 @@
 # Se usan todos los clientes y la capacidad original de la instancia.
 # ------------------------------
 
-import os
-import numpy as np
+import os            # rutas de archivos (os.path.join)
+import numpy as np   # matriz de distancias y guardado en .npz
 
 carpeta_datos = r"C:\Users\LENOVO\ProyectoModelaci-nOptimizacion1\data"
 archivo = os.path.join(carpeta_datos, "Loggi-n401-k23.vrp")

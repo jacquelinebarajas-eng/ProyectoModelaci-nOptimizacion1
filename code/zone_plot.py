@@ -6,9 +6,9 @@
 # por calles (matriz de la instancia).
 # ------------------------------
 
-import os
-import numpy as np
-import matplotlib.pyplot as plt
+import os                          # rutas de archivos y carpetas (os.path.join, os.makedirs)
+import numpy as np                 # coordenadas y datos guardados en .npz
+import matplotlib.pyplot as plt    # gráficas
 
 carpeta_datos = r"C:\Users\LENOVO\ProyectoModelaci-nOptimizacion1\data"
 carpeta_resultados = r"C:\Users\LENOVO\ProyectoModelaci-nOptimizacion1\result"

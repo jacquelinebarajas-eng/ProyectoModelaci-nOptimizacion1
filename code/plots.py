@@ -4,11 +4,11 @@
 #   - Mapas de rutas
 # ------------------------------
 
-import os
-import csv
-import json
-import numpy as np
-import matplotlib.pyplot as plt
+import os                          # rutas de archivos y carpetas (os.path.join, os.makedirs)
+import csv                         # leer la tabla de resultados
+import json                        # leer las rutas de cada plan
+import numpy as np                 # cargar las coordenadas y calcular márgenes
+import matplotlib.pyplot as plt    # gráficas
 
 omega_robusto = 1.0      # plan robusto que se va a dibujar
 
