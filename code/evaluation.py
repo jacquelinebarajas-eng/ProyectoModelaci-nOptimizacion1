@@ -4,10 +4,10 @@
 # supera Q, la ruta falla y el vehículo hace un desvío al depósito.
 # ------------------------------
 
-import os
-import csv
-import json
-import numpy as np
+import os            # rutas de archivos y carpetas (os.path.join, os.makedirs)
+import csv           # guardar los resultados en un archivo .csv
+import json          # leer las rutas de cada plan
+import numpy as np   # simulación Poisson de la demanda y promedios
 
 M = 1000         # días simulados
 semilla = 2019
