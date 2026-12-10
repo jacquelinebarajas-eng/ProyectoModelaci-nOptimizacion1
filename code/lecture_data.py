@@ -6,8 +6,8 @@
 # Se toma un barrio de n clientes alejado del depósito.
 # ------------------------------
 
-import os
-import numpy as np
+import os            # rutas de archivos y carpetas (os.path.join, os.makedirs)
+import numpy as np   # matriz de distancias, selección de la zona (argsort, ix_) y guardado en .npz
 
 carpeta_datos = r"C:\Users\LENOVO\ProyectoModelaci-nOptimizacion1\data"
 os.makedirs(carpeta_datos, exist_ok=True)     # crea la carpeta si no existe
